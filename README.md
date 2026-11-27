@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://aminabdi.vercel.app/">
-    <img src="profile-banner.svg" width="1200" alt="Amin Abdi — Software Engineer" />
+    <img src="profile-banner-dual.png" width="1200" alt="Amin Abdi — Software Engineer" />
   </a>
 </div>
 
